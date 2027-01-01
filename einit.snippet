@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<CodeSnippets  xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header>
+      <Title>einit</Title>
+      <Shortcut>einit</Shortcut>
+      <Description>Code snippet for (un)subscribing to events on Enable/Disable</Description>
+      <Author></Author>
+    </Header>
+    <Snippet>
+      <Declarations>
+        <Literal Editable="false"></Literal>
+      </Declarations>
+      <Code Language="csharp"><![CDATA[private void OnEnable()
+{
+    EventBus.Subscribe<$end$>();
+}
+
+private void OnDisable()
+{
+    EventBus.Unsubscribe<>();
+}]]></Code>
+    </Snippet>
+  </CodeSnippet>
+</CodeSnippets>
