@@ -64,8 +64,7 @@ private void OnEnable()
 {
     EventBus.Subscribe<$end$>();
 }
-```
-```csharp
+
 private void OnDisable()
 {
     EventBus.Unsubscribe<>();
