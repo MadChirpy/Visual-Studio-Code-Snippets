@@ -5,16 +5,20 @@ Custom code snippets for Visual Studio, created using [Snippet Generator](https:
 ```csharp
 // dbl
 Debug.Log("$end$");
-
+```
+```csharp
 // getc
 GetComponent(<$end$>);
-
+```
+```csharp
 // sfpr
 [SerializeField] private $end$;
-
+```
+```csharp
 // stco
 StartCoroutine($end$());
-
+```
+```csharp
 // ston
 public static $end$ Instance;
 
@@ -29,7 +33,8 @@ private void Awake()
         Instance = this;
     }
 }
-
+```
+```csharp
 // stondd
 public static $end$ Instance;
 
@@ -45,30 +50,36 @@ private void Awake()
 	DontDestroyOnLoad(gameObject);
     }
 }
-
+```
+```csharp
 // prie
 private IEnumerator $end$()
 {
     yield return new WaitForSeconds(waitTime);
 }
-
+```
+```csharp
 // einit (Custom events)
 private void OnEnable()
 {
     EventBus.Subscribe<$end$>();
 }
-
+```
+```csharp
 private void OnDisable()
 {
     EventBus.Unsubscribe<>();
 }
-
+```
+```csharp
 // epub (Custom events)
 EventBus.Publish(new $end$());
-
+```
+```csharp
 // esub (Custom events)
 EventBus.Subscribe<$end$>();
-
+```
+```csharp
 // euns (Custom events)
 EventBus.Unsubscribe<$end$>();
 ```
